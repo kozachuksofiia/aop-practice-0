@@ -1,5 +1,6 @@
 package homework.h05;
 
+///
 // advanced
 // https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2205989693/
 public class T2 {
@@ -20,4 +21,7 @@ public class T2 {
                 right--;
             }
         }
+
+        return result;
+    }
 }
